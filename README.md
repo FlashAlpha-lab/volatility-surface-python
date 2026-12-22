@@ -279,8 +279,8 @@ Use the `=F` suffix - bare `ES`/`NQ` are equities, not futures. In raw REST path
 |------|-------------|--------------|
 | Free | 5 | Stock quotes, single-expiry GEX (equities), BSM greeks, IV solver, vol surface |
 | Basic | 250 | + DEX/VEX/CHEX, max pain, ETF/index symbols (SPX, VIX, RUT) |
-| Growth | 2,500 | + Volatility analytics, exposure summary, 0DTE, Kelly sizing |
-| Alpha | Unlimited | + Advanced volatility: SVI, variance surface, arbitrage detection, greeks surfaces, variance swaps |
+| Growth | 10,000 | + Volatility analytics, exposure summary, 0DTE, Kelly sizing, Historical API for the last 12 months |
+| Alpha | Unlimited | + Advanced volatility: SVI, variance surface, arbitrage detection, greeks surfaces, variance swaps, full historical archive since 2017 |
 
 Get your API key at [flashalpha.com](https://flashalpha.com).
 
@@ -326,5 +326,5 @@ MIT
 ## Beyond the basics
 
 This repo computes the math from scratch and against the live API. Production
-workloads (full-universe coverage, point-in-time history, aggregate vanna/charm)
+workloads (full-universe coverage, the full point-in-time archive, aggregate vanna/charm)
 run on the **Alpha tier**: [flashalpha.com/for-quant-teams](https://flashalpha.com/for-quant-teams?utm_source=github&utm_medium=readme&utm_campaign=repo-volatility-surface-python)
